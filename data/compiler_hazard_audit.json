@@ -1,0 +1,273 @@
+[
+  {
+    "regime": "flat_single",
+    "compiler": "schemaguard_omit_last",
+    "prompt_order": [
+      "company",
+      "date",
+      "total"
+    ],
+    "max_severity": "NONE",
+    "hazard_codes": [],
+    "details": []
+  },
+  {
+    "regime": "flat_single",
+    "compiler": "schemaguard_omit_first",
+    "prompt_order": [
+      "company",
+      "date",
+      "total"
+    ],
+    "max_severity": "HIGH",
+    "hazard_codes": [
+      "PREFIX_BRANCH_LOCKIN_OPT_REQ"
+    ],
+    "details": [
+      "Fixed-order grammar places optional key 'total' strictly before required key(s) ['company', 'date'] with no post-required branch. Prompt order places 'company' before 'total', strongly inducing lock-in."
+    ]
+  },
+  {
+    "regime": "flat_single",
+    "compiler": "schemaguard_omit_first",
+    "prompt_order": [
+      "total",
+      "company",
+      "date"
+    ],
+    "max_severity": "MEDIUM",
+    "hazard_codes": [
+      "PREFIX_BRANCH_LOCKIN_OPT_REQ"
+    ],
+    "details": [
+      "Fixed-order grammar places optional key 'total' strictly before required key(s) ['company', 'date'] with no post-required branch. Even with aligned prompt order, document layout or model prior favoring 'company' first can still trigger lock-in."
+    ]
+  },
+  {
+    "regime": "flat_single",
+    "compiler": "schemaguard_omit_free",
+    "prompt_order": [
+      "company",
+      "date",
+      "total"
+    ],
+    "max_severity": "NONE",
+    "hazard_codes": [],
+    "details": []
+  },
+  {
+    "regime": "flat_single",
+    "compiler": "schemaguard_nullable_first",
+    "prompt_order": [
+      "company",
+      "date",
+      "total"
+    ],
+    "max_severity": "INFO",
+    "hazard_codes": [
+      "NULLABLE_ABSTENTION_RISK"
+    ],
+    "details": [
+      "Added key(s) ['total'] use required nullable encoding (immune to prefix-branch lock-in, but prone to coerced fabrication on absent-evidence inputs if uncalibrated)."
+    ]
+  },
+  {
+    "regime": "flat_single",
+    "compiler": "schemaguard_nullable_last",
+    "prompt_order": [
+      "company",
+      "date",
+      "total"
+    ],
+    "max_severity": "INFO",
+    "hazard_codes": [
+      "NULLABLE_ABSTENTION_RISK"
+    ],
+    "details": [
+      "Added key(s) ['total'] use required nullable encoding (immune to prefix-branch lock-in, but prone to coerced fabrication on absent-evidence inputs if uncalibrated)."
+    ]
+  },
+  {
+    "regime": "flat_multi",
+    "compiler": "schemaguard_omit_first",
+    "prompt_order": [
+      "city",
+      "date",
+      "restaurant_name"
+    ],
+    "max_severity": "HIGH",
+    "hazard_codes": [
+      "PREFIX_BRANCH_LOCKIN_OPT_REQ",
+      "PREFIX_BRANCH_LOCKIN_INTER_OPT",
+      "PREFIX_BRANCH_LOCKIN_OPT_REQ"
+    ],
+    "details": [
+      "Fixed-order grammar places optional key 'date' strictly before required key(s) ['city'] with no post-required branch. Prompt order places 'city' before 'date', strongly inducing lock-in.",
+      "Fixed-order grammar orders optional key 'date' strictly before optional key(s) ['restaurant_name']; emitting 'restaurant_name' first irreversibly locks out 'date'.",
+      "Fixed-order grammar places optional key 'restaurant_name' strictly before required key(s) ['city'] with no post-required branch. Prompt order places 'city' before 'restaurant_name', strongly inducing lock-in."
+    ]
+  },
+  {
+    "regime": "flat_multi",
+    "compiler": "schemaguard_omit_last",
+    "prompt_order": [
+      "city",
+      "date",
+      "restaurant_name"
+    ],
+    "max_severity": "MEDIUM",
+    "hazard_codes": [
+      "PREFIX_BRANCH_LOCKIN_INTER_OPT"
+    ],
+    "details": [
+      "Fixed-order grammar orders optional key 'date' strictly before optional key(s) ['restaurant_name']; emitting 'restaurant_name' first irreversibly locks out 'date'."
+    ]
+  },
+  {
+    "regime": "nested_object",
+    "compiler": "schemaguard_omit_first",
+    "prompt_order": [
+      "company",
+      "date",
+      "payment"
+    ],
+    "max_severity": "HIGH",
+    "hazard_codes": [
+      "PREFIX_BRANCH_LOCKIN_OPT_REQ"
+    ],
+    "details": [
+      "Fixed-order grammar places optional key 'payment' strictly before required key(s) ['company', 'date'] with no post-required branch. Prompt order places 'company' before 'payment', strongly inducing lock-in."
+    ]
+  },
+  {
+    "regime": "nested_object",
+    "compiler": "schemaguard_omit_last",
+    "prompt_order": [
+      "company",
+      "date",
+      "payment"
+    ],
+    "max_severity": "NONE",
+    "hazard_codes": [],
+    "details": []
+  },
+  {
+    "regime": "flat_single",
+    "compiler": "llama.cpp_ref(omit_first)",
+    "prompt_order": [
+      "company",
+      "date",
+      "total"
+    ],
+    "max_severity": "NONE",
+    "hazard_codes": [],
+    "details": [],
+    "parsed_key_orders": [
+      [
+        "company",
+        "date",
+        "total"
+      ],
+      [
+        "company",
+        "date"
+      ]
+    ]
+  },
+  {
+    "regime": "flat_single",
+    "compiler": "llama.cpp_ref(omit_last)",
+    "prompt_order": [
+      "company",
+      "date",
+      "total"
+    ],
+    "max_severity": "NONE",
+    "hazard_codes": [],
+    "details": [],
+    "parsed_key_orders": [
+      [
+        "company",
+        "date",
+        "total"
+      ],
+      [
+        "company",
+        "date"
+      ]
+    ]
+  },
+  {
+    "regime": "flat_multi",
+    "compiler": "llama.cpp_ref(omit_first)",
+    "prompt_order": [
+      "city",
+      "date",
+      "restaurant_name"
+    ],
+    "max_severity": "MEDIUM",
+    "hazard_codes": [
+      "PREFIX_BRANCH_LOCKIN_INTER_OPT"
+    ],
+    "details": [
+      "Fixed-order grammar orders optional key 'date' strictly before optional key(s) ['restaurant_name']; emitting 'restaurant_name' first irreversibly locks out 'date'."
+    ],
+    "parsed_key_orders": [
+      [
+        "city",
+        "date",
+        "restaurant_name"
+      ],
+      [
+        "city",
+        "date"
+      ],
+      [
+        "city",
+        "restaurant_name"
+      ],
+      [
+        "city"
+      ]
+    ]
+  },
+  {
+    "regime": "nested_object",
+    "compiler": "llama.cpp_ref(omit_first)",
+    "prompt_order": [
+      "company",
+      "date",
+      "payment"
+    ],
+    "max_severity": "NONE",
+    "hazard_codes": [],
+    "details": [],
+    "parsed_key_orders": [
+      [
+        "company",
+        "date",
+        "payment"
+      ],
+      [
+        "company",
+        "date"
+      ]
+    ]
+  },
+  {
+    "regime": "flat_single",
+    "compiler": "node-llama-cpp_GbnfJsonObjectSchema",
+    "prompt_order": [
+      "company",
+      "date",
+      "total"
+    ],
+    "max_severity": "CRITICAL",
+    "hazard_codes": [
+      "OPTIONAL_COERCED_TO_REQUIRED"
+    ],
+    "details": [
+      "Compiler 'node-llama-cpp_GbnfJsonObjectSchema' silently coerces optional key 'total' into a required key; valid omission payloads are rejected."
+    ]
+  }
+]

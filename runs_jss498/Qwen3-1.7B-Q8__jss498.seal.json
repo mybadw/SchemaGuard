@@ -1,0 +1,12 @@
+{
+  "model_id": "Qwen3-1.7B-Q8",
+  "model_file": "17-q8.gguf",
+  "gpu_layers": 29,
+  "dataset": "jss_main_498.jsonl",
+  "dataset_sha256": "83e438201cbf2929c60996f26f57355a65045fdf083a5f8ee849ea54ed6818f6",
+  "jobs_sha256": "10b10279b8ace1c5f7d809e30b8842cc0d7b8de75c350f41effe7123454b911e",
+  "output_sha256": "61c9ecf3d45ce8c9716085af6de44c7e9496d1c5f7092770dcdaeb4bcf6a9375",
+  "total_calls": 3486,
+  "fixture_checks": 2602,
+  "probed_logits": true
+}

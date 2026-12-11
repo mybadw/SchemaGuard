@@ -1,0 +1,12 @@
+{
+  "model_id": "SmolLM2-1.7B-Q8",
+  "model_file": "smol-q8.gguf",
+  "gpu_layers": 25,
+  "dataset": "jss_main_498.jsonl",
+  "dataset_sha256": "83e438201cbf2929c60996f26f57355a65045fdf083a5f8ee849ea54ed6818f6",
+  "jobs_sha256": "17f96c73aaf0b1dcebe11b3a47c10c10839737b07b274135bf00af8f7f06d1f0",
+  "output_sha256": "a5c9a1bba0a29d74fa81598f331b61902ae133078537ec904b25eec0592c07a1",
+  "total_calls": 3486,
+  "fixture_checks": 2602,
+  "probed_logits": true
+}

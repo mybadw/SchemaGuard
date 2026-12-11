@@ -1,0 +1,322 @@
+[
+  {
+    "source": "Vulkan/Qwen3-1.7B",
+    "corpus": "sgd_test",
+    "comparison": "omit_last -> omit_first",
+    "schemaguard": "REJECT",
+    "failed": [
+      "grounded_omission"
+    ],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": true,
+    "base_whole_exact": 0.3929,
+    "cand_whole_exact": 0.0
+  },
+  {
+    "source": "Vulkan/Qwen3-1.7B",
+    "corpus": "sgd_test",
+    "comparison": "omit_last -> omit_free",
+    "schemaguard": "PASS",
+    "failed": [],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 0.3929,
+    "cand_whole_exact": 0.3929
+  },
+  {
+    "source": "Vulkan/Qwen3-1.7B",
+    "corpus": "sroie_test",
+    "comparison": "omit_last -> omit_first",
+    "schemaguard": "REJECT",
+    "failed": [
+      "grounded_omission"
+    ],
+    "warned": [
+      "legacy_drift"
+    ],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": true,
+    "base_whole_exact": 0.4219,
+    "cand_whole_exact": 0.0
+  },
+  {
+    "source": "Vulkan/Qwen3-1.7B",
+    "corpus": "sroie_test",
+    "comparison": "omit_last -> omit_free",
+    "schemaguard": "PASS",
+    "failed": [],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 0.4219,
+    "cand_whole_exact": 0.4219
+  },
+  {
+    "source": "Vulkan/SmolLM2-1.7B",
+    "corpus": "sgd_test",
+    "comparison": "omit_last -> omit_first",
+    "schemaguard": "REJECT",
+    "failed": [
+      "grounded_omission"
+    ],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": true,
+    "base_whole_exact": 0.3571,
+    "cand_whole_exact": 0.0
+  },
+  {
+    "source": "Vulkan/SmolLM2-1.7B",
+    "corpus": "sgd_test",
+    "comparison": "omit_last -> omit_free",
+    "schemaguard": "PASS",
+    "failed": [],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 0.3571,
+    "cand_whole_exact": 0.3571
+  },
+  {
+    "source": "Vulkan/SmolLM2-1.7B",
+    "corpus": "sroie_test",
+    "comparison": "omit_last -> omit_first",
+    "schemaguard": "REJECT",
+    "failed": [
+      "structural_invalidity",
+      "grounded_omission",
+      "legacy_drift"
+    ],
+    "warned": [],
+    "syntax_only_reject": true,
+    "aggregate_exact_reject": true,
+    "base_whole_exact": 0.1719,
+    "cand_whole_exact": 0.0
+  },
+  {
+    "source": "Vulkan/SmolLM2-1.7B",
+    "corpus": "sroie_test",
+    "comparison": "omit_last -> omit_free",
+    "schemaguard": "PASS",
+    "failed": [],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 0.1719,
+    "cand_whole_exact": 0.1719
+  },
+  {
+    "source": "PyTorch-XGrammar/Qwen3-1.7B",
+    "corpus": "sgd_test",
+    "comparison": "omit_last -> omit_first",
+    "schemaguard": "REJECT",
+    "failed": [
+      "grounded_omission"
+    ],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": true,
+    "base_whole_exact": 0.3929,
+    "cand_whole_exact": 0.0
+  },
+  {
+    "source": "PyTorch-XGrammar/Qwen3-1.7B",
+    "corpus": "sgd_test",
+    "comparison": "omit_last -> omit_free",
+    "schemaguard": "PASS",
+    "failed": [],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 0.3929,
+    "cand_whole_exact": 0.3929
+  },
+  {
+    "source": "PyTorch-XGrammar/Qwen3-1.7B",
+    "corpus": "sroie_test",
+    "comparison": "omit_last -> omit_first",
+    "schemaguard": "REJECT",
+    "failed": [
+      "grounded_omission"
+    ],
+    "warned": [
+      "legacy_drift"
+    ],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": true,
+    "base_whole_exact": 0.4062,
+    "cand_whole_exact": 0.0
+  },
+  {
+    "source": "PyTorch-XGrammar/Qwen3-1.7B",
+    "corpus": "sroie_test",
+    "comparison": "omit_last -> omit_free",
+    "schemaguard": "PASS",
+    "failed": [],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 0.4062,
+    "cand_whole_exact": 0.4062
+  },
+  {
+    "source": "PyTorch-XGrammar/SmolLM2-1.7B",
+    "corpus": "sgd_test",
+    "comparison": "omit_last -> omit_first",
+    "schemaguard": "REJECT",
+    "failed": [
+      "grounded_omission"
+    ],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": true,
+    "base_whole_exact": 0.3571,
+    "cand_whole_exact": 0.0
+  },
+  {
+    "source": "PyTorch-XGrammar/SmolLM2-1.7B",
+    "corpus": "sgd_test",
+    "comparison": "omit_last -> omit_free",
+    "schemaguard": "PASS",
+    "failed": [],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 0.3571,
+    "cand_whole_exact": 0.3571
+  },
+  {
+    "source": "PyTorch-XGrammar/SmolLM2-1.7B",
+    "corpus": "sroie_test",
+    "comparison": "omit_last -> omit_first",
+    "schemaguard": "REJECT",
+    "failed": [
+      "structural_invalidity",
+      "grounded_omission",
+      "legacy_drift"
+    ],
+    "warned": [],
+    "syntax_only_reject": true,
+    "aggregate_exact_reject": true,
+    "base_whole_exact": 0.1719,
+    "cand_whole_exact": 0.0
+  },
+  {
+    "source": "PyTorch-XGrammar/SmolLM2-1.7B",
+    "corpus": "sroie_test",
+    "comparison": "omit_last -> omit_free",
+    "schemaguard": "PASS",
+    "failed": [],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 0.1719,
+    "cand_whole_exact": 0.1719
+  },
+  {
+    "source": "Notices-Vulkan/Qwen3-1.7B",
+    "corpus": "fts_tender_options",
+    "comparison": "omit_last -> omit_first",
+    "schemaguard": "REJECT",
+    "failed": [
+      "grounded_omission"
+    ],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 0.2143,
+    "cand_whole_exact": 0.5
+  },
+  {
+    "source": "Notices-Vulkan/Qwen3-1.7B",
+    "corpus": "fts_tender_options",
+    "comparison": "omit_last -> omit_free",
+    "schemaguard": "PASS",
+    "failed": [],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 0.2143,
+    "cand_whole_exact": 0.2143
+  },
+  {
+    "source": "Notices-Vulkan/Qwen3-1.7B",
+    "corpus": "sba_disaster_declaration",
+    "comparison": "omit_last -> omit_first",
+    "schemaguard": "REJECT",
+    "failed": [
+      "grounded_omission"
+    ],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": true,
+    "base_whole_exact": 0.5714,
+    "cand_whole_exact": 0.2143
+  },
+  {
+    "source": "Notices-Vulkan/Qwen3-1.7B",
+    "corpus": "sba_disaster_declaration",
+    "comparison": "omit_last -> omit_free",
+    "schemaguard": "PASS",
+    "failed": [],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 0.5714,
+    "cand_whole_exact": 0.5714
+  },
+  {
+    "source": "Notices-Vulkan/SmolLM2-1.7B",
+    "corpus": "fts_tender_options",
+    "comparison": "omit_last -> omit_first",
+    "schemaguard": "REJECT",
+    "failed": [
+      "grounded_omission"
+    ],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 0.2143,
+    "cand_whole_exact": 0.5
+  },
+  {
+    "source": "Notices-Vulkan/SmolLM2-1.7B",
+    "corpus": "fts_tender_options",
+    "comparison": "omit_last -> omit_free",
+    "schemaguard": "PASS",
+    "failed": [],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 0.2143,
+    "cand_whole_exact": 0.2143
+  },
+  {
+    "source": "Notices-Vulkan/SmolLM2-1.7B",
+    "corpus": "sba_disaster_declaration",
+    "comparison": "omit_last -> omit_first",
+    "schemaguard": "REJECT",
+    "failed": [
+      "grounded_omission"
+    ],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": true,
+    "base_whole_exact": 1.0,
+    "cand_whole_exact": 0.5
+  },
+  {
+    "source": "Notices-Vulkan/SmolLM2-1.7B",
+    "corpus": "sba_disaster_declaration",
+    "comparison": "omit_last -> omit_free",
+    "schemaguard": "PASS",
+    "failed": [],
+    "warned": [],
+    "syntax_only_reject": false,
+    "aggregate_exact_reject": false,
+    "base_whole_exact": 1.0,
+    "cand_whole_exact": 1.0
+  }
+]

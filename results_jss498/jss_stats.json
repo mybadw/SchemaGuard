@@ -1,0 +1,30 @@
+{
+  "n_models": 5,
+  "models": [
+    "Llama-3.1-8B-Q4",
+    "Qwen3-1.7B-Q8",
+    "Qwen3-4B-Q4",
+    "Qwen3-8B-Q4",
+    "SmolLM2-1.7B-Q8"
+  ],
+  "corpora": [
+    "sroie_flat",
+    "sroie_nested",
+    "sgd_mixed",
+    "sgd_multi",
+    "public_notices"
+  ],
+  "rq2_pearson_r": 0.9185,
+  "rq2_spearman_rho": 0.8264,
+  "rq2_n_cells": 50,
+  "rq2_mean_omissions_explained_by_prior": 0.9241,
+  "gate_harmful_total": 48,
+  "gate_safe_total": 25,
+  "gate_schemaguard_tp": 48,
+  "gate_syntax_tp": 6,
+  "gate_agg_tp": 42,
+  "gate_schemaguard_tn": 25,
+  "gate_syntax_tn": 25,
+  "gate_agg_tn": 25,
+  "compiler_audit_rows": 15
+}

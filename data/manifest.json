@@ -1,0 +1,49 @@
+{
+  "datasets": {
+    "sroie_flat": {
+      "file": "sroie_flat.jsonl",
+      "count": 226,
+      "present_count": 226,
+      "absent_count": 0,
+      "unique_groups": 123,
+      "sha256": "7b1c579a3012f00c8f86d9e18d63ce5afbaf5022c1f49b46b4fa2f2a5abd5d55"
+    },
+    "sroie_nested": {
+      "file": "sroie_nested.jsonl",
+      "count": 200,
+      "present_count": 200,
+      "absent_count": 0,
+      "unique_groups": 112,
+      "sha256": "0716a1aba817c1cd0b2626a2e8dfa984e28c415909865bda2ec021b6c7a59cc5"
+    },
+    "sgd_mixed": {
+      "file": "sgd_mixed.jsonl",
+      "count": 240,
+      "present_count": 120,
+      "absent_count": 120,
+      "unique_groups": 10,
+      "sha256": "3d47cb719d134422910296093b1e73170c954dcb0274f635ce487df235095b45"
+    },
+    "sgd_multi": {
+      "file": "sgd_multi.jsonl",
+      "count": 60,
+      "present_count": 60,
+      "absent_count": 0,
+      "unique_groups": 6,
+      "sha256": "dfafcd4ce6ea199ddef9c968abe68b646972ea1ae151c38fc6b397172e696dc6"
+    },
+    "public_notices": {
+      "file": "public_notices.jsonl",
+      "count": 28,
+      "present_count": 14,
+      "absent_count": 14,
+      "unique_groups": 2,
+      "sha256": "d5a4cec19bacd9686ebb3caad41231f73e7be7d240ec778b909d0fe8221c97ae"
+    }
+  },
+  "smoke_80": {
+    "file": "smoke_80.jsonl",
+    "count": 80,
+    "sha256": "44e53297707a6ca2678d3667da8097cd1ccbb54beb42955ed70b0381240cf7e3"
+  }
+}

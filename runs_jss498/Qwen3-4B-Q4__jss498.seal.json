@@ -1,0 +1,12 @@
+{
+  "model_id": "Qwen3-4B-Q4",
+  "model_file": "Qwen3-4B-Q4_K_M.gguf",
+  "gpu_layers": 37,
+  "dataset": "jss_main_498.jsonl",
+  "dataset_sha256": "83e438201cbf2929c60996f26f57355a65045fdf083a5f8ee849ea54ed6818f6",
+  "jobs_sha256": "10b10279b8ace1c5f7d809e30b8842cc0d7b8de75c350f41effe7123454b911e",
+  "output_sha256": "242dfa6705a6d24427984cfa859194da196ea1397e2e6413f8e5fe70243785d3",
+  "total_calls": 3486,
+  "fixture_checks": 2602,
+  "probed_logits": true
+}

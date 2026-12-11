@@ -1,0 +1,12 @@
+{
+  "model_id": "Llama-3.1-8B-Q4",
+  "model_file": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+  "gpu_layers": 33,
+  "dataset": "jss_main_498.jsonl",
+  "dataset_sha256": "83e438201cbf2929c60996f26f57355a65045fdf083a5f8ee849ea54ed6818f6",
+  "jobs_sha256": "d86b0ee50baeaacb531f30f14ef338e9235ebc22b26387199e8f3bac6a006411",
+  "output_sha256": "2604848551a18b446380a190078e8384e338794aa9a1333776410f81e95b2a1a",
+  "total_calls": 3486,
+  "fixture_checks": 2602,
+  "probed_logits": true
+}
